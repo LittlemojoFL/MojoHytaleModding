@@ -1,0 +1,20 @@
+{
+  "Group": "mojo",
+  "Name": "mojomod",
+  "Version": "1.0.0",
+  "Description": "",
+  "Authors": [
+    {
+      "Name": "mojo"
+    }
+  ],
+  "Website": "https://google.com",
+  "ServerVersion": "*",
+  "Dependencies": {
+    "Hytale:EntityModule": "*"
+  },
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "com.mojo.modding.Core",
+  "IncludesAssetPack": true
+}
